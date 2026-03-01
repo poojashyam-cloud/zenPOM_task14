@@ -3,13 +3,16 @@ This task covers
    contains - BasePage
               LoginPage
               DashboardPage
+              
 2-Each page have curresponding Webelement and corresponding funtions in it
+
 3-Test script consist of the folowing validations
-    contains- succcessful login
-              unsuccessful login
-              validated email inputbox
-              validated password inputbox
-              validated submit button
+    contains- succcessful login,
+              unsuccessful login,
+              validated email inputbox,
+              validated password inputbox,
+              validated submit button,
               validated logout 
           
     
+

@@ -11,6 +11,7 @@ INVALID_USERNAME = "abc"
 INVALID_PASSWORD = "abc"
 
 @pytest.fixture
+
 def test_validate_username_input(driver):
     login_page = LoginPage(driver)
     assert login_page.is_username_displayed()
@@ -39,6 +40,7 @@ def test_logout(driver):
     login_page.login(VALID_USERNAME, VALID_PASSWORD)
     time.sleep(20)
     dashboard = DashboardPage(driver)
+    dashboard.close_popup()
     dashboard.logout()
     time.sleep(10)
     assert "login" in driver.current_url.lower()
